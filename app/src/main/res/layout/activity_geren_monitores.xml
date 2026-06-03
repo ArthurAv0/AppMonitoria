@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A237E">
+
+    <RelativeLayout
+        android:id="@+id/headerMonitores"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imgProfMonitor"
+            android:layout_width="50dp" android:layout_height="50dp"
+            android:src="@android:drawable/ic_menu_gallery"
+            app:shapeAppearanceOverlay="@style/CircleImage" android:background="#DDD"/>
+
+        <TextView
+            android:id="@+id/txtNomeHeader"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgProfMonitor" android:layout_centerVertical="true"
+            android:layout_marginStart="10dp" android:text=""
+            android:textColor="#FFF" android:textStyle="bold" android:textSize="18sp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCadastrarMonitor"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true" android:layout_centerVertical="true"
+            android:text="Cadastrar Monitor" android:textAllCaps="false"
+            android:backgroundTint="#000" android:textColor="#FFF"
+            app:cornerRadius="8dp"/>
+    </RelativeLayout>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:cardCornerRadius="30dp"
+        android:layout_marginBottom="-30dp"
+        app:layout_constraintTop_toBottomOf="@id/headerMonitores"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tituloMon"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Monitores" android:textSize="22sp" android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"/>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="80dp"
+                app:layout_constraintTop_toBottomOf="@id/tituloMon"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <LinearLayout android:id="@+id/containerListaMonitores" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cardMonitorExemplo"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp" app:cardCornerRadius="12dp" app:strokeWidth="1dp" app:strokeColor="#DDD">
+
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+                            <com.google.android.material.imageview.ShapeableImageView
+                                android:id="@+id/imgMonEx" android:layout_width="60dp" android:layout_height="60dp"
+                                android:src="@android:drawable/ic_menu_gallery" app:shapeAppearanceOverlay="@style/CircleImage" android:background="#DDD"/>
+
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_toEndOf="@id/imgMonEx" android:layout_marginStart="12dp">
+                                <TextView android:id="@+id/txtNomeMonitorEx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Francisco Inácio da Silva" android:textStyle="bold" android:textColor="#000" android:textSize="16sp"/>
+                                <TextView android:id="@+id/txtDisciplinaMonEx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Desenvolvimento Mobile" android:textSize="13sp"/>
+                                <TextView android:id="@+id/txtMatriculaMonEx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2422556" android:textSize="12sp"/>
+                            </LinearLayout>
+
+                            <ImageButton android:id="@+id/btnExcluirMonitor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/ic_menu_close_clear_cancel" android:background="?attr/selectableItemBackgroundBorderless"/>
+                        </RelativeLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+            </ScrollView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/navBarMonitores"
+                android:layout_width="match_parent" android:layout_height="65dp"
+                android:layout_marginBottom="40dp" app:cardCornerRadius="18dp" app:cardBackgroundColor="#1A237E"
+                app:layout_constraintBottom_toBottomOf="parent">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageButton android:id="@+id/btnNavHomeMonitor" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:src="@android:drawable/ic_menu_today" android:background="?attr/selectableItemBackgroundBorderless" app:tint="#FFF" android:padding="14dp" android:scaleType="fitCenter"/>
+                    <ImageButton android:id="@+id/btnNavLivro" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:src="@android:drawable/ic_menu_agenda" android:background="?attr/selectableItemBackgroundBorderless" app:tint="#FFF" android:padding="14dp" android:scaleType="fitCenter"/>
+                    <ImageButton android:id="@+id/btnNavPrancheta" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:src="@android:drawable/ic_menu_edit" android:background="?attr/selectableItemBackgroundBorderless" app:tint="#FFF" android:padding="14dp" android:scaleType="fitCenter"/>
+                    <ImageButton android:id="@+id/btnNavChapeu" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:src="@android:drawable/ic_menu_directions" android:background="?attr/selectableItemBackgroundBorderless" app:tint="#FFF" android:padding="14dp" android:scaleType="fitCenter"/>
+                    <ImageButton android:id="@+id/btnNavCalendario" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:src="@android:drawable/ic_menu_my_calendar" android:background="?attr/selectableItemBackgroundBorderless" app:tint="#FFF" android:padding="14dp" android:scaleType="fitCenter"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496214783927",
+    "project_id": "appmonitoria-f3216",
+    "storage_bucket": "appmonitoria-f3216.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496214783927:android:4cb40e4b9a038d14cf1a32",
+        "android_client_info": {
+          "package_name": "com.example.appmonitoria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbKG6c4OL0VXA3tHyLruNR1fLcDzDNA8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
